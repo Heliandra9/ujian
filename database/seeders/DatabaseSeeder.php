@@ -28,5 +28,61 @@ class DatabaseSeeder extends Seeder
             'nama_barang' => 'example barang',
             'harga_barang' => '1000',
         ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-002',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-003',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-004',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-005',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-006',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-007',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-008',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-009',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        Barang::create([
+            'kode_barang' => 'Brg-010',
+            'nama_barang' => 'example barang',
+            'harga_barang' => '1000',
+        ]);
+
+        
     }
 }

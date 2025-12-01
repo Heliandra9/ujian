@@ -9,7 +9,7 @@ class BarangController extends Controller
 {
     public function index()
     {
-        $barang = Barang::paginate(1);
+        $barang = Barang::paginate(5);
 
         return view('welcome', compact('barang'));
     }
