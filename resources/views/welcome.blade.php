@@ -14,7 +14,7 @@
 
     </head>
     <body class="bg-[#FDFDFC] dark:bg-[#0a0a0a] min-h-screen w-full">
-        <div class="w-full flex justify-between bg-zinc-800 p-4 text-xl font-bold text-white">
+        <div class="w-full items-center flex justify-between bg-zinc-800 p-4 text-xl font-bold text-white">
             Kelola Barang
             <!-- Modal toggle -->
             <button data-modal-target="authentication-modal" data-modal-toggle="authentication-modal" class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" type="button">
